@@ -2,6 +2,19 @@ Informa os dados e execute o ./checkdisponibilidade.sh
 Informe o ip correspondente
 
 
+#ssh-keygen -t ed25519 -C "ajorgest@gmail.com"                    
+# depois adicione a .pub em Settings → SSH and GPG keys
+
+cat ~/.ssh/id_ed25519.pub
+
+
+Vá para https://github.com/settings/ssh
+Clique em New SSH key
+
+Cole o conteúdo da chave
+
+Teste a conexão com o GitHub
+ssh -T git@github.com
 
 echo "# check-port-docker" >> README.md
 git init
