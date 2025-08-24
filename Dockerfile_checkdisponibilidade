@@ -1,0 +1,9 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+
+COPY check_ports.py .
+
+RUN pip install requests
+
+ENTRYPOINT ["python", "check_ports.py"]
